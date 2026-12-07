@@ -1,0 +1,6 @@
+# Built binary (repo-root only, so cmd/curl_proxy/ is still tracked)
+/curl_proxy
+
+# Config and state (may contain credentials)
+*.yaml
+state.json
